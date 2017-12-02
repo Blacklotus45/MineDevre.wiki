@@ -8,7 +8,7 @@ Olsada olmasada projemizin hayali fikirleri :sweat_smile:
 * kaydedilebilir olması
 * paylaşılabilir olması
 * sürükle bırak ile yerleştirilmesi
-* belirtilen iki nokta arası yol çizilecek
+* belirtilen iki nokta arası yol çizilecek(Auto complete)
 * Devreye görsel feedbackler eklenmesi(animasyon ya da renklerle ayırma)
 * Ekstra bilgi butonu "i" ya da hint
 * Devreleri modül haline getirebilme
