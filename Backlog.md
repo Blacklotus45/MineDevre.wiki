@@ -1,14 +1,15 @@
 Welcome to the MineDevre backlog!
 
-Olsada olmasada projemizin hayali fikirleri :sweat_smile:  
+-Arayüzün genel olarak tasarlanması(devre elemanlarının bulunduğu pencere ve devrenin oluşacağı alan).
 
-* Rc devre elemanları olacak: pil, resistans, bobin, voltmetre, ampermetre, anahtar, kondansatör
-* Devre bağlanış yolları seri/paralel
-* parametrik içerik, değiştirilebilir değerler
-* kaydedilebilir olması
-* paylaşılabilir olması
-* sürükle bırak ile yerleştirilmesi
-* belirtilen iki nokta arası yol çizilecek(Auto complete)
-* Devreye görsel feedbackler eklenmesi(animasyon ya da renklerle ayırma)
-* Ekstra bilgi butonu "i" ya da hint
-* Devreleri modül haline getirebilme
+-Devre elemanlarının programa eklenmesi.
+
+-Devre elemanlarının sürükle bırak işleviyle devreye eklenmesi ve devrenin oluşturulması.
+
+-Elemanların devreye elendiğinde gerekli işlemlerin yapılması.
+
+-Devrenin saklanması ve saklanması için veritabanının oluşturulması.
+
+-Devrenin veritabanında saklanabilecek formata getirilmesi.
+
+-Devrenin bütün olarak çalışır hale getirilmesi ve yapılanların birleştirilmesi.
