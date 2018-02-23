@@ -10,6 +10,6 @@ Welcome to the MineDevre backlog!
 
 -Devrenin saklanması ve saklanması için veritabanının oluşturulması.
 
--Devrenin veritabanında saklanabilecek formata getirilmesi.
+-Devre elemanlarının saklanabilecek formata getirilmesi.
 
 -Devrenin bütün olarak çalışır hale getirilmesi ve yapılanların birleştirilmesi.
